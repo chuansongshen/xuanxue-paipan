@@ -1,0 +1,14 @@
+README.md
+  h_ef7685910a67f3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de58ed1b5336488570fe2d6cc7feb0b21fba8180",
+  "prompts": {},
+  "humans": {
+    "h_ef7685910a67f3": {
+      "author": "zhaowentao <zhaowentao@cmhi.chinamobile.com>"
+    }
+  }
+}
