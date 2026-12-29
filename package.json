@@ -1,0 +1,125 @@
+{
+  "name": "xuanxue-paipan",
+  "version": "0.1.0",
+  "description": "中国传统术数排盘纯算法库：奇门遁甲、大六壬、六爻、四柱八字、紫微斗数（ESM）",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./qimen": {
+      "types": "./types/qimen.d.ts",
+      "default": "./src/qimen.js"
+    },
+    "./constants": {
+      "types": "./types/constants.d.ts",
+      "default": "./src/constants.js"
+    },
+    "./daliuren": {
+      "types": "./types/daliuren.d.ts",
+      "default": "./src/daliuren.js"
+    },
+    "./daliuren/pro": {
+      "types": "./types/daliuren_pro.d.ts",
+      "default": "./src/daliuren_pro.js"
+    },
+    "./daliuren/zhizhi": {
+      "types": "./types/zhizhi_data.d.ts",
+      "default": "./src/zhizhi_data.js"
+    },
+    "./liuyao": {
+      "types": "./types/liuyao.d.ts",
+      "default": "./src/liuyao.js"
+    },
+    "./liuyao/data": {
+      "types": "./types/liuyao_data.d.ts",
+      "default": "./src/liuyao_data.js"
+    },
+    "./liuyao/yaoci": {
+      "types": "./types/hexagram_yaoci_data.d.ts",
+      "default": "./src/hexagram_yaoci_data.js"
+    },
+    "./bazi": {
+      "types": "./types/bazi.d.ts",
+      "default": "./src/bazi.js"
+    },
+    "./ziwei": {
+      "types": "./types/ziwei.d.ts",
+      "default": "./src/ziwei.js"
+    },
+    "./ziwei/app": {
+      "types": "./types/ziwei_app.d.ts",
+      "default": "./src/ziwei_app.js"
+    },
+    "./ziwei/brightness": {
+      "types": "./types/ziwei_brightness.d.ts",
+      "default": "./src/ziwei_brightness.js"
+    },
+    "./ziwei/calendar": {
+      "types": "./types/ziwei_calendar.d.ts",
+      "default": "./src/ziwei_calendar.js"
+    },
+    "./ziwei/copy": {
+      "types": "./types/ziwei_copy.d.ts",
+      "default": "./src/ziwei_copy.js"
+    },
+    "./ziwei/display": {
+      "types": "./types/ziwei_display.d.ts",
+      "default": "./src/ziwei_display.js"
+    },
+    "./ziwei/naming": {
+      "types": "./types/ziwei_naming.d.ts",
+      "default": "./src/ziwei_naming.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/run-all.js",
+    "lint": "eslint .",
+    "prepublishOnly": "npm run lint && npm test"
+  },
+  "keywords": [
+    "paipan",
+    "xuanxue",
+    "qimen",
+    "daliuren",
+    "liuyao",
+    "bazi",
+    "ziwei",
+    "奇门遁甲",
+    "大六壬",
+    "六爻",
+    "八字",
+    "紫微斗数",
+    "排盘"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chuansongshen/xuanxue-paipan.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.19",
+    "iztro": "^2.5.8",
+    "lunar-javascript": "^1.7.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0"
+  }
+}
