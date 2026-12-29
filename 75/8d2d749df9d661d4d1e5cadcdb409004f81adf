@@ -1,0 +1,116 @@
+.gitignore
+  h_ef7685910a67f3 1-21
+LICENSE
+  h_ef7685910a67f3 1-21
+README.md
+  h_ef7685910a67f3 2-104
+eslint.config.js
+  h_ef7685910a67f3 1-34
+package-lock.json
+  h_ef7685910a67f3 1-1190
+package.json
+  h_ef7685910a67f3 1-125
+src/bazi.js
+  h_ef7685910a67f3 1-982
+src/constants.js
+  h_ef7685910a67f3 1-91
+src/daliuren.js
+  h_ef7685910a67f3 1-1424
+src/daliuren_pro.js
+  h_ef7685910a67f3 1-123
+src/hexagram_yaoci_data.js
+  h_ef7685910a67f3 1-134
+src/index.js
+  h_ef7685910a67f3 1-86
+src/liuyao.js
+  h_ef7685910a67f3 1-503
+src/liuyao_data.js
+  h_ef7685910a67f3 1-108
+src/qimen.js
+  h_ef7685910a67f3 1-772
+src/zhizhi_data.js
+  h_ef7685910a67f3 1-726
+src/ziwei.js
+  h_ef7685910a67f3 1-786
+src/ziwei_app.js
+  h_ef7685910a67f3 1-371
+src/ziwei_brightness.js
+  h_ef7685910a67f3 1-93
+src/ziwei_calendar.js
+  h_ef7685910a67f3 1-81
+src/ziwei_copy.js
+  h_ef7685910a67f3 1-262
+src/ziwei_display.js
+  h_ef7685910a67f3 1-262
+src/ziwei_naming.js
+  h_ef7685910a67f3 1-43
+tests/run-all.js
+  h_ef7685910a67f3 1-42
+tests/test_bazi.js
+  h_ef7685910a67f3 1-66
+tests/test_daliuren_bieze_bazhuan.js
+  h_ef7685910a67f3 1-55
+tests/test_daliuren_fuyin.js
+  h_ef7685910a67f3 1-54
+tests/test_daliuren_pro_rows.js
+  h_ef7685910a67f3 1-67
+tests/test_daliuren_reference_cases.js
+  h_ef7685910a67f3 1-44
+tests/test_exports.js
+  h_ef7685910a67f3 1-108
+tests/test_liuyao.js
+  h_ef7685910a67f3 1-131
+tests/test_qimen.js
+  h_ef7685910a67f3 1-188
+tests/test_shensha_distribution.js
+  h_ef7685910a67f3 1-71
+tests/test_shensha_expanded.js
+  h_ef7685910a67f3 1-113
+tests/test_ziwei.js
+  h_ef7685910a67f3 1-548
+types/bazi.d.ts
+  h_ef7685910a67f3 1-83
+types/constants.d.ts
+  h_ef7685910a67f3 1-8
+types/daliuren.d.ts
+  h_ef7685910a67f3 1-54
+types/daliuren_pro.d.ts
+  h_ef7685910a67f3 1-30
+types/hexagram_yaoci_data.d.ts
+  h_ef7685910a67f3 1-7
+types/index.d.ts
+  h_ef7685910a67f3 1-26
+types/liuyao.d.ts
+  h_ef7685910a67f3 1-77
+types/liuyao_data.d.ts
+  h_ef7685910a67f3 1-14
+types/qimen.d.ts
+  h_ef7685910a67f3 1-49
+types/zhizhi_data.d.ts
+  h_ef7685910a67f3 1
+types/ziwei.d.ts
+  h_ef7685910a67f3 1-112
+types/ziwei_app.d.ts
+  h_ef7685910a67f3 1-94
+types/ziwei_brightness.d.ts
+  h_ef7685910a67f3 1-4
+types/ziwei_calendar.d.ts
+  h_ef7685910a67f3 1-17
+types/ziwei_copy.d.ts
+  h_ef7685910a67f3 1-6
+types/ziwei_display.d.ts
+  h_ef7685910a67f3 1-61
+types/ziwei_naming.d.ts
+  h_ef7685910a67f3 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "758d2d749df9d661d4d1e5cadcdb409004f81adf",
+  "prompts": {},
+  "humans": {
+    "h_ef7685910a67f3": {
+      "author": "zhaowentao <zhaowentao@cmhi.chinamobile.com>"
+    }
+  }
+}
